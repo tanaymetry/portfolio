@@ -1,0 +1,42 @@
+# Tanay Mishra (tanaymetry)
+
+> Tanay Mishra is a 15-year-old software developer and competitive programmer based in Mumbai, India, known online as `tanaymetry`.
+
+## Identity
+- **Name**: Tanay Mishra
+- **Handle**: tanaymetry
+- **Location**: Mumbai, India
+- **Website**: https://tanaymishra.vercel.app
+- **GitHub**: https://github.com/tanaymetry
+- **LinkedIn**: https://linkedin.com/in/tanay-mishra-dev
+- **X (Twitter)**: https://x.com/tanaymetry
+- **Stack Overflow**: https://stackoverflow.com/users/33375934/tanay-mishra
+- **Instagram**: https://www.instagram.com/tanaymetry
+- **Reddit**: https://www.reddit.com/user/Terminay
+
+## Technical Focus
+- **Languages**: C++, Python, TypeScript, JavaScript, Rust, C#
+- **Frameworks & Tools**: React, FastAPI, NumPy, Matplotlib, Unity, PostgreSQL, MySQL, MongoDB, Vercel, Render
+- **Competitive Programming**: Codeforces (1000+ ELO), CodeChef, LeetCode
+
+## Key Projects
+- **scrap** (Rust): A simple, fast, scrappy C++ package manager built in Rust in collaboration with @albertunc. (https://github.com/tanaymetry/scrap, https://scrap.readthedocs.io)
+- **leanpass** (Python): A lightweight machine learning library in Python for educational neural networks and reading source code. (https://github.com/tanaymetry/leanpass, https://leanpass.vercel.app)
+- **whatsapplinux** (Rust): A small native WhatsApp client for Linux, macOS, and Windows. (https://github.com/tanaymetry/whatsapplinux)
+- **kjudge** (Python): A local competitive programming judge. (https://github.com/tanaymetry/kjudge, https://tanaymetry.github.io/kjudge/)
+- **loop** (TypeScript): NYPO 2026 FINALS project. (https://github.com/tanaymetry/loop, https://tanaymetry.github.io/loop/)
+- **Tabular**: Timetable web application. (https://github.com/tanaymetry/Tabular, https://momento-silk.vercel.app)
+- **SweetBot** (Python): Python bot project. (https://github.com/tanaymetry/SweetBot)
+
+## Competitions & Recognition
+- Indian Qualifier in Mathematics (IOQM) 2026 — Regional Certificate
+- AI VidyaSetu 1.0 (2025–26) Winner
+- The Rotary Knowledge Quest Competition (2023) Winner
+- Science Olympiad Foundation (SOF) Science, Mathematics, and Cyber Olympiads
+- Indexed in `awesome-machine-learning` on GitHub
+- National-stage Karate Gold Medalist (WFSKO, SASKAI, TSKA)
+
+## Pages
+- [Home](https://tanaymishra.vercel.app/)
+- [Projects](https://tanaymishra.vercel.app/projects.html)
+- [About](https://tanaymishra.vercel.app/about.html)
