@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Projects — Tanay Mishra</title>
+    <meta
+      name="description"
+      content="Open-source projects by Tanay Mishra across Rust, Python, and TypeScript."
+    />
+    <link rel="stylesheet" href="styles.css" />
+    <script src="script.js"></script>
+  </head>
+  <body>
+    <header class="site-nav-wrap">
+      <div class="container">
+        <nav class="site-navbar" role="navigation" aria-label="main navigation">
+          <a href="index.html" class="brand-link">Tanay Mishra</a>
+
+          <button
+            type="button"
+            class="nav-burger-btn"
+            id="nav-burger"
+            aria-label="Toggle navigation menu"
+            aria-expanded="false"
+          >
+            <span class="burger-line"></span>
+            <span class="burger-line"></span>
+            <span class="burger-line"></span>
+          </button>
+
+          <div class="nav-links-group" id="nav-menu">
+            <a class="nav-link is-active" href="projects.html">Projects</a>
+            <a class="nav-link" href="about.html">About</a>
+            <a
+              class="nav-link"
+              href="https://github.com/tanaymetry"
+              target="_blank"
+              rel="noopener noreferrer"
+              >GitHub</a
+            >
+            <span class="nav-divider" aria-hidden="true"></span>
+            <button
+              id="dark-mode-toggle"
+              class="dark-mode-toggle"
+              aria-label="Toggle dark mode"
+              title="Toggle dark mode"
+            >
+              <svg
+                id="sun-icon"
+                xmlns="http://www.w3.org/2000/svg"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <circle cx="12" cy="12" r="5"></circle>
+                <line x1="12" y1="1" x2="12" y2="3"></line>
+                <line x1="12" y1="21" x2="12" y2="23"></line>
+                <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+                <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+                <line x1="1" y1="12" x2="3" y2="12"></line>
+                <line x1="21" y1="12" x2="23" y2="12"></line>
+                <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+                <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+              </svg>
+              <svg
+                id="moon-icon"
+                xmlns="http://www.w3.org/2000/svg"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                style="display: none"
+              >
+                <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+              </svg>
+            </button>
+          </div>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <div class="container">
+        <div class="page-header">
+          <h1 class="hero-title">Projects</h1>
+          <p class="section-subheading">
+            Open-source tools, desktop clients, and web experiments from
+            <a
+              href="https://github.com/tanaymetry"
+              target="_blank"
+              rel="noopener noreferrer"
+              >github.com/tanaymetry</a
+            >.
+          </p>
+        </div>
+
+        <div class="project-list">
+          <article class="project-card">
+            <div class="card-top">
+              <span class="card-tag">Rust</span>
+              <span class="card-count">CLI</span>
+            </div>
+            <h2 class="card-title">scrap</h2>
+            <p class="card-desc">
+              A simple, fast, scrappy C++ package manager built in Rust in
+              collaboration with @albertunc.
+            </p>
+            <div class="project-links">
+              <a
+                href="https://github.com/tanaymetry/scrap"
+                target="_blank"
+                rel="noopener noreferrer"
+                >GitHub &rarr;</a
+              >
+              <a
+                href="https://scrap.readthedocs.io"
+                target="_blank"
+                rel="noopener noreferrer"
+                >Docs &rarr;</a
+              >
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="card-top">
+              <span class="card-tag">Rust</span>
+              <span class="card-count">Desktop</span>
+            </div>
+            <h2 class="card-title">whatsapplinux</h2>
+            <p class="card-desc">
+              A small native WhatsApp client for Linux, macOS, and Windows.
+            </p>
+            <div class="project-links">
+              <a
+                href="https://github.com/tanaymetry/whatsapplinux"
+                target="_blank"
+                rel="noopener noreferrer"
+                >GitHub &rarr;</a
+              >
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="card-top">
+              <span class="card-tag">Python</span>
+              <span class="card-count">Tooling</span>
+            </div>
+            <h2 class="card-title">kjudge</h2>
+            <p class="card-desc">
+              A local competitive programming judge for running and verifying
+              solutions against test cases.
+            </p>
+            <div class="project-links">
+              <a
+                href="https://github.com/tanaymetry/kjudge"
+                target="_blank"
+                rel="noopener noreferrer"
+                >GitHub &rarr;</a
+              >
+              <a
+                href="https://tanaymetry.github.io/kjudge/"
+                target="_blank"
+                rel="noopener noreferrer"
+                >Site &rarr;</a
+              >
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="card-top">
+              <span class="card-tag">Python</span>
+              <span class="card-count">Utility</span>
+            </div>
+            <h2 class="card-title">leanpass</h2>
+            <p class="card-desc">
+              A lightweight machine learning library in Python for educational
+              neural networks and reading source code.
+            </p>
+            <div class="project-links">
+              <a
+                href="https://github.com/tanaymetry/leanpass"
+                target="_blank"
+                rel="noopener noreferrer"
+                >GitHub &rarr;</a
+              >
+              <a
+                href="https://leanpass.vercel.app"
+                target="_blank"
+                rel="noopener noreferrer"
+                >Live &rarr;</a
+              >
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="card-top">
+              <span class="card-tag">TypeScript</span>
+              <span class="card-count">Web</span>
+            </div>
+            <h2 class="card-title">loop</h2>
+            <p class="card-desc">NYPO 2026 FINALS project.</p>
+            <div class="project-links">
+              <a
+                href="https://github.com/tanaymetry/loop"
+                target="_blank"
+                rel="noopener noreferrer"
+                >GitHub &rarr;</a
+              >
+              <a
+                href="https://tanaymetry.github.io/loop/"
+                target="_blank"
+                rel="noopener noreferrer"
+                >Live &rarr;</a
+              >
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="card-top">
+              <span class="card-tag">Web</span>
+              <span class="card-count">App</span>
+            </div>
+            <h2 class="card-title">Tabular</h2>
+            <p class="card-desc">Timetable web application.</p>
+            <div class="project-links">
+              <a
+                href="https://github.com/tanaymetry/Tabular"
+                target="_blank"
+                rel="noopener noreferrer"
+                >GitHub &rarr;</a
+              >
+              <a
+                href="https://momento-silk.vercel.app"
+                target="_blank"
+                rel="noopener noreferrer"
+                >Live &rarr;</a
+              >
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="card-top">
+              <span class="card-tag">Python</span>
+              <span class="card-count">Bot</span>
+            </div>
+            <h2 class="card-title">SweetBot</h2>
+            <p class="card-desc">Python bot project.</p>
+            <div class="project-links">
+              <a
+                href="https://github.com/tanaymetry/SweetBot"
+                target="_blank"
+                rel="noopener noreferrer"
+                >GitHub &rarr;</a
+              >
+            </div>
+          </article>
+        </div>
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <div class="footer-bottom-bar" style="border-top: none; padding-top: 0">
+          <span>&copy; 2026 Tanay Mishra.</span>
+          <a href="index.html">&larr; Back to home</a>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
